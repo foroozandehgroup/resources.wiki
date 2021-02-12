@@ -1,0 +1,5 @@
+Welcome to the resources wiki!
+
+.. math::
+
+   \mathrm{i}\hbar\frac{\partial}{\partial t} |\Psi\rangle = \hat{H}\Psi
