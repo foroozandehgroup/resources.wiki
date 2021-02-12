@@ -1,4 +1,0 @@
-Welcome to the resources wiki!
-
-.. math::
-   E = mc^2
